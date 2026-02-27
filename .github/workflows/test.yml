@@ -1,0 +1,15 @@
+name: DevConnect Test Run
+
+on:
+  workflow_dispatch:
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v3
+
+      - name: Print message
+        run: echo "DevConnect V3 is alive 🚀"
